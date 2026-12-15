@@ -1,0 +1,9 @@
+target/
+*.class
+*.jar
+*.log
+*.zip
+*.db
+*.db-*
+.env
+nbproject/private/
